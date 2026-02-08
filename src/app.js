@@ -18,10 +18,18 @@ function home() {
 
 function about() {
     doc.container.innerHTML = `
-        <h1>About</h1>
+        <h1>Névjegy</h1>
         <p>
-            About generated project
+            tetrapeze
         </p>
+        <p>
+            2026-02-08
+        </p>
+        <div>
+            <a href="https://github.com/oktatte/tetrapeze" target="_blank">
+                https://github.com/oktatte/tetrapeze
+            </a>
+        </div>
     `
 }
 
@@ -70,7 +78,7 @@ const routes = {
 }
 
 function render(path) {
-    const hash = window.location.hash.replace('/', '') || 'home'
+    const hash = window.location.hash.replace('#/', '') || 'home'
     const target = routes[hash] ? hash : 'home'
 
     if (routes[target]) {
